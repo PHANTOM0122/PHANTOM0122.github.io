@@ -1,143 +1,98 @@
 ---
+layout: about
+title: about
 permalink: /
-title: "HEEJOON MOON"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+subtitle: Ph.D. student · <a href="https://www.sailab.kr/">Spatial AI Lab</a>, Department of Artificial Intelligence, Hanyang University
+
+profile:
+  align: left
+  image: prof_pic.jpg
+  image_circular: false
+
+selected_papers: true
+social: false # icons are placed at the top of the page body instead
+
+announcements:
+  enabled: true
+  scrollable: true
+  limit: 8
+
+latest_posts:
+  enabled: false
 ---
 
-## About Me 👨‍💻
-👋 Hi there, I'm Heejoon. Thanks for visiting my website! ✨ 
- 
-I'm a 1st year Ph.D. student at Hanyang university, [Spatial AI Lab](https://www.sailab.kr/
-) (Advisor: Prof. [Je Hyeong Hong](https://zrr.kr/YkZK)). Previously, I was an undergraduate researcher at [AIR (AI & Robotics) Lab](http://airlab.khu.ac.kr/), advised by Prof. [Hyosoek Hwang](https://zrr.kr/OzVb) at KyungHee University.
+<style>
+  @media (min-width: 576px) {
+    .profile { width: 22%; }
+  }
+  .profile .more-info { font-size: 0.85rem; }
+  article .clearfix > ul { overflow: hidden; padding-left: 1.6rem; }
+  .top-social { text-align: left; margin-bottom: 0.8rem; }
+  .top-social .contact-icons { font-size: 1.7rem; line-height: 1; }
+  .top-social .contact-icons a { margin-right: 0.55rem; }
+  .top-social .contact-icons a svg { width: 1.7rem; height: 1.7rem; margin-bottom: 0; }
+  .top-social .contact-icons a img { width: 1.6rem; height: 1.6rem; margin-bottom: 0; }
+  .venue-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin: 0.6rem 0 0.5rem; }
+  .venue-card { width: 9.2rem; text-align: center; }
+  .venue-logo { height: 3.6rem; background: #fff; border-radius: 0.4rem; box-shadow: 0 1px 3px rgba(0,0,0,0.18); display: flex; align-items: center; justify-content: center; padding: 0.35rem 0.5rem; }
+  .venue-logo img { max-height: 100%; max-width: 100%; object-fit: contain; }
+  .venue-logo-fill { padding: 0; overflow: hidden; }
+  .venue-logo-fill { background: #d1a753; }
+  .venue-logo-fill img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+  .venue-label { font-size: 0.85rem; margin-top: 0.35rem; line-height: 1.3; }
+  .venue-award { font-size: 0.8rem; color: var(--global-theme-color); font-weight: 600; }
+</style>
 
-## Research Interests 📚
+<div class="social top-social"><div class="contact-icons">{% social_links %}</div></div>
 
-- **Geometric Computer Vision:** Visual Localization, 3D Line Geometry, Structure-from-Motion
-- **Embodied AI:** Sensor Fusion Based Perception in Robotics & Autonomous Vehicles   
-- **Spatial AI:** Camera & LiDAR Localization, Scene Coordinate Regression
+Hi, I'm Heejoon! 👋 Welcome to my website. I am a Ph.D. student in the integrated M.S.–Ph.D. program at [Spatial AI Lab](https://www.sailab.kr/), Hanyang University, advised by Prof. [Je Hyeong Hong](https://sites.google.com/view/hyvision). Before that, I was an undergraduate researcher at [AI & Robotics Lab](http://airlab.khu.ac.kr/), Kyung Hee University, working with Prof. Hyoseok Hwang, and graduated _summa cum laude_ (ranked #1) in Software Convergence.
 
-## News 📰
- - **[Jun. 2026]** One paper is accpeted to **ECCV 2026**! 🇸🇪
- - **[Jun. 2026]** One paper is accpeted to **IROS 2026**! 🇺🇸
- - **[Apr. 2026]** Our paper has been selected for an **Oral Presentation and Award Candidate** (Top 0.89\% of accepted papers) at CVPR 2026!
- - **[Feb. 2026]** I'll serve as a conference reviewer of **ECCV 2026**
- - **[Feb. 2026]** One paper is accpeted to **CVPR 2026**! 🇺🇸
- - **[Nov. 2025]** I'll serve as a conference reviewer of **CVPR 2026**!
+My research focuses on **camera & LiDAR mapping and localization**, **cross-view geo-localization**, and **visual privacy**. Recently, I have been working on sensor-fusion-based scene coordinate regression for implicit 3D mapping, and on privacy-preserving visual localization.
 
-<details>
-  <summary><strong>More news</strong></summary>
-  <ul>
-    <li><strong>[Sep. 2025]</strong> I'll serve as a conference reviewer of <strong>3DV 2026</strong>!</li>
-    <li><strong>[Jul. 2025]</strong> I've accepted an internship at Hyundai Rotem as a research intern (3D Computer Vision)</li>
-    <li><strong>[Aug. 2024]</strong> I have been invited to present at the poster session in Korean Conference on Computer Vision (KCCV) 2024 🇰🇷</li>
-    <li><strong>[Aug. 2024]</strong> One paper is accepted to <strong>BMVC 2024</strong> 🇬🇧</li>
-    <li><strong>[Feb. 2024]</strong> One paper is accepted to <strong>CVPR 2024</strong> 🇺🇸</li>
-    <li><strong>[Aug. 2024]</strong> Started Integrated MS-PhD journey at the Hanyang University <a href="https://www.sailab.kr/">Spatial AI Lab</a> 🎓</li>
-    <li><strong>[Aug. 2023]</strong> I graduated <strong>Summa Cum Laude</strong>, ranked top 1 out of college. What an honor! 🏆🎓</li>
-    <li><strong>[Aug. 2023]</strong> One paper got accepted to <strong>IEEE Journal of Biomedical and Health Informatics (IF: 7.7)</strong> 📄</li>
-    <li><strong>[Jun. 2023]</strong> I was awarded the <strong>LG Electronics Group Best Paper Award</strong> at the 2023 IEIE Summer Annual Conference 🏆</li>
-  </ul>
-</details>
+- **Camera & LiDAR Mapping and Localization** — scene coordinate regression, implicit 3D mapping, sensor fusion
+- **Cross-View Geo-Localization** — localizing ground-level images against aerial and satellite views
+- **Visual Privacy** — privacy-preserving visual localization, 3D line/ray geometry, minimal solvers, scene inversion attacks
 
-  
-## Education 🎓
+## Experience
 
-- [**Integrated MS-PhD**] Hanyang university, Dept. of Artificial Intelligence (2023.09 ~ Present)
-- [**BS**] KyungHee university, Dept. of Software Convergence, Robot & Vision Track (2018.03. ~ 2023.08)
-
-<!-- ## I'm currently working & studying 
-- Privacy-Preserving Localization
-- 3D Vision & SLAM -->
-
-## Working Experiences 🧑‍💼
-<table>
-  <tr>
-    <td style="border: none; padding-right: 20px;">
-      <img src="../images/rotem.png" width="150">
-    </td>
-    <td style="border: none; vertical-align: middle;">
-      <strong>[Hyundai Rotem]</strong> 3D Computer Vision Research Intern (2025.07 ~ 2025.08)
-      <br>
-      <span style="font-size: 0.95em; color: #555;">Sensor Fusion based 3D Anomaly Detection.</span>
-    </td>
-  </tr>
-</table>
-
-
-## Selected Papers 📄
-
-### ARC-Loc: Leveraging Azimuthal Ray Convergence as a Geometric Cue for Direct Cross-View Localization
-<div style="display: flex; gap: 2px; align-items: center; flex-wrap: nowrap; margin: 0; padding: 0;">
-  <img src="../images/ARCLoc.png" style="height: 200px; width: auto; display: block; margin: 0; padding: 0;">
+<div class="row mt-2 mb-3 align-items-center">
+  <div class="col-3 col-sm-2">{% include figure.liquid loading="eager" path="assets/img/kakaomobility.png" class="img-fluid rounded" alt="Kakao Mobility" %}</div>
+  <div class="col">
+    <b>Kakao Mobility</b> — Autonomous Driving Research Intern <span class="text-muted">(Jan. 2027 – )</span><br>
+    <span class="text-muted">HD Mapping & Localization Team.</span>
+  </div>
+</div>
+<div class="row mt-2 mb-2 align-items-center">
+  <div class="col-3 col-sm-2">{% include figure.liquid loading="eager" path="assets/img/rotem.png" class="img-fluid rounded" alt="Hyundai Rotem" %}</div>
+  <div class="col">
+    <b>Hyundai Rotem</b> (Hyundai Motor Group) — 3D Vision Research Intern <span class="text-muted">(Jul. 2025 – Aug. 2025)</span><br>
+    <span class="text-muted">Sensor-fusion-based 3D anomaly detection.</span>
+  </div>
 </div>
 
-Hyeongsik Kim*, Mincheol Kim*, **Heejoon Moon** and Je Hyeong Hong<br>
-_European Conference on Computer Vision (ECCV), 2026_
+## Academic Service
 
-### ReLoc: Rethinking Scene Coordinate Regression Architecture for Robust Outdoor LiDAR-based Localization
-<div style="display: flex; gap: 2px; align-items: center; flex-wrap: nowrap; margin: 0; padding: 0;">
-  <img src="../images/ReLoc.png" style="height: 200px; width: auto; display: block; margin: 0; padding: 0;">
-  <video controls style="height: 200px; width: auto; display: block; margin: 0; padding: 0;">
-    <source src="../images/ReLoc_IROS.mp4" type="video/mp4">
-  </video>
+**Conference Reviewer**
+
+<div class="venue-row">
+  <div class="venue-card">
+    <div class="venue-logo"><img src="{{ '/assets/img/venues/icml.png' | relative_url }}" alt="ICML" loading="lazy"></div>
+    <div class="venue-label">ICML 2027</div>
+  </div>
+  <div class="venue-card">
+    <div class="venue-logo venue-logo-fill"><img src="{{ '/assets/img/venues/3dv.jpg' | relative_url }}" alt="3DV" loading="lazy"></div>
+    <div class="venue-label">3DV 2027, 2026</div>
+  </div>
+  <div class="venue-card">
+    <div class="venue-logo"><img src="{{ '/assets/img/venues/neurips.png' | relative_url }}" alt="NeurIPS" loading="lazy"></div>
+    <div class="venue-label">NeurIPS 2026<br><span class="venue-award">🏅 Top Reviewer</span></div>
+  </div>
+  <div class="venue-card">
+    <div class="venue-logo"><img src="{{ '/assets/img/venues/eccv.png' | relative_url }}" alt="ECCV" loading="lazy"></div>
+    <div class="venue-label">ECCV 2026</div>
+  </div>
+  <div class="venue-card">
+    <div class="venue-logo"><img src="{{ '/assets/img/venues/cvpr.png' | relative_url }}" alt="CVPR" loading="lazy"></div>
+    <div class="venue-label">CVPR 2026</div>
+  </div>
 </div>
-
-**Heejoon Moon**, Yurim Cho, and Je Hyeong Hong  
-_IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026._
-
-
-### Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization
-<div style="display: flex; gap: 2px; align-items: center; flex-wrap: nowrap; margin: 0; padding: 0;">
-  <img src="../images/DCL_teaser.png" style="height: 150px; width: auto; display: block; margin: 0; padding: 0;">
-  <img src="../images/DCL_teaser2.png" style="height: 150px; width: auto; display: block; margin: 0; padding: 0;">
-</div>
-
-
-Jeonggon Kim, **Heejoon Moon**, Je Hyeong Hong  
-_IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), <span style="color: red;"><strong>ORAL presentation</strong></span>, 2026._<br>
-[PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.pdf) | [Code](https://github.com/SpatialAILab/DCL-privacy-preserving-visual-localization)
-
----
-
-
-### Depth-Guided Privacy-Preserving Visual Localization Using 3D Sphere Clouds
-<div style="display: flex; gap: 2px; align-items: center;">
-  <img src="../images/spherecloud_generation.png" width="300" height="150">
-  <img src="../images/spherecloud_attack.png" width="300" height="150">
-</div>
-
-**Heejoon Moon**, Jongwoo Lee, Jeonggon Kim, Je Hyeong Hong  
-_British Machine Vision Conference (BMVC), 2024._  
-[PDF](https://bmva-archive.org.uk/bmvc/2024/papers/Paper_267/paper.pdf) | [Code](https://github.com/PHANTOM0122/Sphere-cloud)
-
----
-
-### Efficient Privacy-Preserving Visual Localization Using 3D Ray Clouds 
-<img src="../images/Raycloud1.png" width="300" height="150"><img src="../images/Raycloud2.png" width="300" height="150">
-
-**Heejoon Moon**, Chungwhan Lee, Je Hyeong Hong  
-_IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024._  
-[PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.pdf) | [Code](https://github.com/PHANTOM0122/Ray-cloud)
-
----
-
-### Generative Perturbation Network for Universal Adversarial Attacks on Brain-Computer Interfaces 
-<img src="../images/GPN.jpg" width="400" height="200">
-
-Jiyoung Jung, **Heejoon Moon**, Geunhyeok Yu, Hyoseok Hwang  
-_IEEE JOURNAL OF BIOMEDICAL AND HEALTH INFORMATICS_  
-[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10213992) | [Code](https://github.com/AIRLABkhu/Generative-Perturbation-Networks)
-
-## Selected Projects 🚀
-- [**3D Reconstruction with Multi-View RGB-D Images**](https://github.com/PHANTOM0122/3D_Object_Reconstruction) (Github stars: 85)
-- [ **KITTI360 Tutorial** ](https://github.com/PHANTOM0122/KITTI360_Tutorial)
-- [ **Turtlebot Manipulation with Optical Flow in Gazebo Simulation** ](https://github.com/PHANTOM0122/ROS_Gazebo_Simulator_with_Opticalflow)
-- [ **3D Reconstruction using Stereo Vision** ](https://github.com/PHANTOM0122/3D_Reconstruction)
-- [ **Image Style Transfer** ](https://github.com/Hyper-Vision-DeepLearning/Style-Transfer)
-
-## Hobby
-- Golf
-- Big fan of Doosan Bears baseball team, KBO!

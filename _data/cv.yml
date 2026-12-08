@@ -1,0 +1,153 @@
+cv:
+  name: Heejoon Moon
+  label: Ph.D. Student, Spatial AI Lab, Hanyang University
+  email: wilko97@hanyang.ac.kr
+  location: Seoul, South Korea
+  website: https://phantom0122.github.io
+  summary: My research interests include camera & LiDAR localization, learning-based 3D mapping, visual privacy, and spatial AI. My recent work focuses on sensor-fusion-based scene coordinate regression for implicit 3D mapping and privacy-preserving visual localization.
+
+  social_networks:
+    - network: GitHub
+      username: PHANTOM0122
+    - network: LinkedIn
+      username: heejoon-moon-8063b6184
+    - network: Google Scholar
+      username: _nl273EAAAAJ
+
+  sections:
+    Education:
+      - institution: Hanyang University
+        location: Seoul, South Korea
+        url: https://www.hanyang.ac.kr/
+        area: Artificial Intelligence
+        studyType: Integrated M.S.–Ph.D.
+        start_date: 2023-09
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Je Hyeong Hong, Spatial AI Lab"
+          - Fully funded by the Hanyang University AI Scholarship
+
+      - institution: Kyung Hee University
+        location: Yongin, South Korea
+        url: https://www.khu.ac.kr/
+        area: Software Convergence (Robot & Vision Track)
+        studyType: B.S.
+        start_date: 2018-03
+        end_date: 2023-08
+        highlights:
+          - Summa cum laude, ranked 1st of 80 students
+          - Majored in the Robot & Vision Track
+          - Fully funded by the Kyung Hee University Software Scholarship
+
+    Experience:
+      - company: Kakao Mobility
+        position: Autonomous Driving Research Intern
+        location: Pangyo, South Korea
+        start_date: 2027-01
+        end_date: present
+        highlights:
+          - HD Mapping & Localization Team
+
+      - company: Hyundai Rotem (Hyundai Motor Group)
+        position: 3D Vision Research Intern
+        location: Uiwang, South Korea
+        start_date: 2025-07
+        end_date: 2025-08
+        highlights:
+          - Sensor-fusion-based 3D anomaly detection
+
+      - company: Spatial AI Lab, Hanyang University
+        position: Graduate Researcher (Advisor Prof. Je Hyeong Hong)
+        location: Seoul, South Korea
+        start_date: 2023-02
+        end_date: present
+        highlights:
+          - Privacy-preserving visual localization, scene coordinate regression, LiDAR localization
+          - Collaboration with Dr. Sudipta N. Sinha on privacy-preserving image queries (3DV 2027)
+          - Student tutor for Computer Vision (Fall 2023)
+
+      - company: AI & Robotics Lab, Kyung Hee University
+        position: Undergraduate Research Intern (Advisor Prof. Hyoseok Hwang)
+        location: Yongin, South Korea
+        start_date: 2021-03
+        end_date: 2022-12
+        highlights:
+          - Adversarial attacks on brain-computer interfaces, leading to a Q1 journal paper (IEEE JBHI)
+          - Student tutor for Robot Sensor Data Processing and Robot Programming (2022)
+
+    Publications:
+      - title: 2D Feature Lattices for Privacy-Preserving Image Queries in Visual Localization
+        publisher: 3DV 2027 (also at the PPVLM Workshop, ECCV 2026)
+        releaseDate: 2027
+      - title: "ARC-Loc: Leveraging Azimuthal Ray Convergence as a Geometric Cue for Direct Cross-View Localization"
+        publisher: ECCV 2026
+        releaseDate: 2026
+        url: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2553.pdf
+      - title: "ReLoc: Rethinking Scene Coordinate Regression Architecture for Robust Outdoor LiDAR-based Localization"
+        publisher: IROS 2026
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2609.33344
+      - title: "Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization"
+        publisher: CVPR 2026 (Oral Presentation)
+        releaseDate: 2026
+        url: https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.pdf
+      - title: Depth-Guided Privacy-Preserving Visual Localization Using 3D Sphere Clouds
+        publisher: BMVC 2024
+        releaseDate: 2024
+        url: https://bmva-archive.org.uk/bmvc/2024/papers/Paper_267/paper.pdf
+      - title: Efficient Privacy-Preserving Visual Localization Using 3D Ray Clouds
+        publisher: CVPR 2024
+        releaseDate: 2024
+        url: https://openaccess.thecvf.com/content/CVPR2024/papers/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.pdf
+      - title: Generative Perturbation Network for Universal Adversarial Attacks on Brain-Computer Interfaces
+        publisher: IEEE Journal of Biomedical and Health Informatics
+        releaseDate: 2023
+        url: https://ieeexplore.ieee.org/document/10213992
+
+    Patents:
+      - bullet: "Privacy-Preserving Image-based Localization using 3D Ray Clouds — J. H. Hong, H. Moon, C. Lee (South Korea, PCT)"
+
+    Awards:
+      - title: NeurIPS 2026 Top Reviewer
+        date: 2026
+        awarder: NeurIPS
+      - title: Summa Cum Laude
+        date: 2023-08
+        awarder: Kyung Hee University
+        summary: Ranked 1st for 8 consecutive undergraduate semesters
+      - title: LG Electronics Group Best Paper Award
+        date: 2023-06
+        awarder: IEIE Summer Annual Conference 2023
+        url: https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11522417
+      - title: Software Festival Award — Campus Images with Neural Style Transfer
+        date: 2021-11
+        awarder: Kyung Hee University
+        url: https://swf.khu.ac.kr/swfest_dataAnalysis_2021/94
+      - title: Dean's List
+        date: 2018–2023
+        awarder: Kyung Hee University
+        summary: Fall 2018 – Fall 2023, for academic excellence
+
+    Academic Service:
+      - label: Conference reviewer
+        details: ICML 2027 · 3DV 2027, 2026 · NeurIPS 2026 (Top Reviewer) · ECCV 2026 · CVPR 2026
+      - label: Invited poster
+        details: KCCV 2026 (Busan, Aug. 2026) · KCCV 2024 (Busan, Aug. 2024)
+
+    Teaching:
+      - bullet: "Student Tutor, Hanyang University — Computer Vision (Sep. 2023 – Dec. 2023)"
+      - bullet: "Student Tutor, Kyung Hee University — Robot Sensor Data Processing, Robot Programming (Mar. 2022 – Dec. 2022)"
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "C/C++, Python"
+      - name: Frameworks
+        icon: fa-solid fa-cubes
+        keywords: "PyTorch, Eigen, Ceres Solver, ROS, Open3D, OpenCV, scikit-learn"
+
+    Languages:
+      - name: Korean
+        summary: Native
+      - name: English
+        summary: Fluent

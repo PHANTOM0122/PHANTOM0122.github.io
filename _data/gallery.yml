@@ -1,0 +1,38 @@
+# Gallery: one block per conference/trip, newest first.
+# Photos live in assets/img/gallery/<folder>/ (resized, metadata stripped).
+
+- title: IROS 2026
+  location: Pittsburgh, USA
+  date: Sep. 2026
+  photos:
+    - src: assets/img/gallery/iros2026/01-reloc-poster.jpg
+      caption: "Presenting ReLoc at the poster session"
+    - src: assets/img/gallery/iros2026/02-poster-chat.jpg
+    - src: assets/img/gallery/iros2026/03-poster-session.jpg
+
+- title: ECCV 2026
+  location: Malmö, Sweden
+  date: Sep. 2026
+  photos:
+    - src: assets/img/gallery/eccv2026/01-arcloc-poster.jpg
+      caption: "Presenting ARC-Loc at the poster session"
+    - src: assets/img/gallery/eccv2026/02-friends.jpg
+    - src: assets/img/gallery/eccv2026/03-oral-session.jpg
+    - src: assets/img/gallery/eccv2026/04-malmo.jpg
+    - src: assets/img/gallery/eccv2026/05-coffee.jpg
+    - src: assets/img/gallery/eccv2026/06-venue.jpg
+    - src: assets/img/gallery/eccv2026/07-selfie.jpg
+
+- title: CVPR 2026
+  location: Denver, USA
+  date: Jun. 2026
+  photos:
+    - src: assets/img/gallery/cvpr2026/01-dcl-poster.jpg
+      caption: "With our DCL poster (Oral · Award Candidate)"
+    - src: assets/img/gallery/cvpr2026/02-dcl-session.jpg
+      caption: "Oral & award-candidate poster session for DCL"
+    - src: assets/img/gallery/cvpr2026/03-group.jpg
+      caption: "Spatial AI Lab at CVPR 2026"
+    - src: assets/img/gallery/cvpr2026/04-cvpr-sign.jpg
+    - src: assets/img/gallery/cvpr2026/05-expo.jpg
+    - src: assets/img/gallery/cvpr2026/06-denver-night.jpg

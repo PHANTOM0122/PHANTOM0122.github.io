@@ -1,0 +1,17 @@
+"ECCV":
+  url: https://eccv.ecva.net/
+  color: "#1f6f8b"
+"IROS":
+  color: "#00629b"
+"CVPR":
+  url: https://cvpr.thecvf.com/
+  color: "#1b4f9c"
+"BMVC":
+  url: https://bmvc2024.org/
+  color: "#6a3d9a"
+"JBHI":
+  url: https://www.embs.org/jbhi/
+  color: "#2e7d32"
+"3DV":
+  url: https://3dvconf.github.io/
+  color: "#c0392b"
